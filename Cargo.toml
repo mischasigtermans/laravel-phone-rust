@@ -26,14 +26,14 @@ features = ["database", "laravel/database-sqlite"]
 database = ["laravel/database"]
 
 [dependencies]
-laravel = { package = "laravel-rust", version = "0.1.2", default-features = false }
+laravel = { package = "laravel-rust", version = "0.2", default-features = false }
 phonenumber = "0.3.10"
 regex = "1"
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 
 [dev-dependencies]
-laravel = { package = "laravel-rust", version = "0.1.2", default-features = false, features = ["database-sqlite"] }
+laravel = { package = "laravel-rust", version = "0.2", default-features = false, features = ["database-sqlite"] }
 
 [lints.rust]
 unsafe_code = "forbid"
