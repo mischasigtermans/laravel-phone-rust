@@ -9,7 +9,7 @@ Try it live on [mischa.sigtermans.me](https://mischa.sigtermans.me/project/larav
 
 ## Installation
 
-Requires Rust 1.99 and `laravel-rust` 0.1.
+Requires Rust 1.99 and `laravel-rust` 0.2.
 
 ```sh
 cargo add laravel-phone-rust
