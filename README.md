@@ -11,7 +11,7 @@ For [Laravel Go](https://laravel.com/go), see [laravel-phone-go](https://github.
 
 ## Installation
 
-Requires Rust 1.99 and `laravel-rust` 0.2.
+Requires Rust 1.99 and `laravel-rust` 0.7.
 
 ```sh
 cargo add laravel-phone-rust

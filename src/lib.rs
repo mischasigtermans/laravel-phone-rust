@@ -33,7 +33,7 @@ use std::hash::{Hash, Hasher};
 use std::str::FromStr;
 
 #[cfg(feature = "database")]
-use laravel::db::{AnyRow, Decode, Nullable, Value};
+use laravel::db::{Decode, Nullable, Row, Value};
 use phonenumber::country::Id;
 use phonenumber::metadata::DATABASE;
 use phonenumber::{Metadata, Mode, PhoneNumber};
@@ -431,7 +431,7 @@ impl<'de> Deserialize<'de> for Phone {
 /// Reads a column of E.164 text as [`Deserialize`] does.
 #[cfg(feature = "database")]
 impl Decode for Phone {
-    fn decode(row: &AnyRow, index: usize) -> laravel::Result<Self> {
+    fn decode(row: &Row, index: usize) -> laravel::Result<Self> {
         Ok(Phone::read_stored(&String::decode(row, index)?)?)
     }
 }
